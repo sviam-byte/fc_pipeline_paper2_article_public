@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "analysis_unit": "target participant after averaging scores across seeds 42/43/44",
+  "primary_result": "pooled Monte Carlo batches",
+  "batch_role": "computational stability diagnostic, not independent replication",
+  "source_provenance": "Derived from retained local transfer subject scores; subject-level rows are not redistributed in this repository.",
+  "input_rows_local": 101808,
+  "participant_cell_rows_local": 33936,
+  "cells": 168,
+  "n_permutations_per_batch": 10000,
+  "batch_master_seeds": [2026071801, 2026071802],
+  "primary_total_permutations": 20000,
+  "primary_pass_counts": {"bh": 53, "by": 32, "maxT": 14},
+  "batch_pass_counts": [
+    {"bh": 53, "by": 32, "maxT": 14},
+    {"bh": 51, "by": 33, "maxT": 14}
+  ],
+  "batch_stability": {
+    "bh_intersection": 51,
+    "bh_union": 53,
+    "bh_jaccard": 0.9622641509433962,
+    "by_intersection": 32,
+    "by_union": 33,
+    "maxT_intersection": 14,
+    "maxT_union": 14,
+    "max_absolute_empirical_p_difference": 0.020797920207979104
+  }
+}

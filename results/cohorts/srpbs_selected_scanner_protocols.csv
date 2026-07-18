@@ -1,0 +1,5 @@
+protocol,site_code,site_full,scanner,field_strength,coil_channels,tr_seconds_source,te_ms,flip_angle_deg,matrix,field_of_view_mm,in_plane_resolution_mm,slice_thickness_mm,slice_gap_mm,n_slices,n_volumes,scan_time,eyes
+1,SWA,Showa university,SIEMENS  Verio,3T,12,2.5,30,80,64 x 64,212,3.3 x 3.3,3.2,0.8,40,244,10min 17s,Fixate
+6,KUT,Kyoto university,SIEMENS  TimTrio,3,32-channel phased array head coil,"2,500",30,80,64  x  64,212 x 212 ,3.3125 X 3.3125,3.2,0.8,40,240 + 4 (dummy),10 min + 10s (dummy),Fixate
+7,KTT,Kyoto university ,SIEMENS Trio,3,8-channel phased array head coil,"2,000",30,90,64 x 48 ,256 x192,4.0 x 4.0,4,0,30,182,6 min,Fixate
+8,UTO,University of Tokyo,GE Discovery MR750w,3T,Head 24,2.5,30,80,64 x 64 ,212,3.3,3.2,0.8,40,240 + 4 (dummy),10 min + 10s (dummy),Fixate

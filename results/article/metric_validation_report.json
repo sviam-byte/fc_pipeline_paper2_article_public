@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "validated_utc": "2026-07-14T18:58:52.070426+00:00",
+  "checks": {
+    "subjects": 172,
+    "classes": {
+      "0": 122,
+      "1": 50
+    },
+    "feature_dimensions": {
+      "pearson": [
+        172,
+        66
+      ],
+      "partial_ledoit_wolf": [
+        172,
+        66
+      ],
+      "gaussian_te_lag1": [
+        172,
+        132
+      ]
+    },
+    "oof_rows": 1548,
+    "duplicates": 0,
+    "missing_predictions": 0,
+    "auc_range_ok": true,
+    "interval_order_ok": true,
+    "p_range_ok": true,
+    "pearson_seed42_rerun_max_abs_diff": 1.1102230246251565e-16,
+    "pearson_seed42_rerun_same_folds": true
+  }
+}

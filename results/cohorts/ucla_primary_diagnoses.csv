@@ -1,0 +1,6 @@
+primary_scid_diagnosis,n,diagnostic_system,instrument,icd10_f20_confirmed
+"295.30 Schizophrenia, Paranoid Type",21,DSM-IV-TR,SCID-I,False
+295.70 Schizoaffective Disorder,11,DSM-IV-TR,SCID-I,False
+"295.90 Schizophrenia, Undifferentiated Type",11,DSM-IV-TR,SCID-I,False
+"295.60 Schizophrenia, Residual Type",6,DSM-IV-TR,SCID-I,False
+"295.10 Schizophrenia, Disorganized Type",1,DSM-IV-TR,SCID-I,False

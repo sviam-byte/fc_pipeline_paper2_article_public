@@ -1,0 +1,55 @@
+source_label,normalized_label,participants_named,named_records,current_users
+Abilify/ Aripiprazole,abilify/ aripiprazole,10,13,9
+Risperdal/ Risperidone,risperdal/ risperidone,10,10,8
+Seroquel/ Quetiapine,seroquel/ quetiapine,9,10,9
+Zyprexa/ Olanzapine,zyprexa/ olanzapine,8,8,8
+Geodon/ Ziprasidone,geodon/ ziprasidone,6,7,6
+Cogentin/ Benztropine,cogentin/ benztropine,5,5,5
+Lithium Carbonate/Eskalith/Lithonate/ etc,lithium carbonate/eskalith/lithonate/ etc,5,5,4
+Ativan/ Lorazepam,ativan/ lorazepam,4,5,3
+Lexapro/ Escitalopram oxalate,lexapro/ escitalopram oxalate,4,4,4
+Paxil/ Paroxetine,paxil/ paroxetine,4,4,4
+Prozac/ Fluoxetine,prozac/ fluoxetine,4,4,4
+Celexa/ Citalopram,celexa/ citalopram,3,3,3
+Clonazepam/ Klonopin,clonazepam/ klonopin,3,3,3
+Depakote/ Divalproex,depakote/ divalproex,3,3,3
+Klonopin/ Clonazepam,klonopin/ clonazepam,3,3,3
+Ambien/ Zolpidem,ambien/ zolpidem,2,2,2
+Artane/Trihexyphenidyl,artane/trihexyphenidyl,2,2,2
+Atenolol/ Tenormin,atenolol/ tenormin,2,2,2
+Clozaril/ Clozapine,clozaril/ clozapine,2,2,2
+ECT,ect,2,2,0
+Invega / Paliperidone,invega / paliperidone,2,2,2
+Lamictal/ Lamotrigine,lamictal/ lamotrigine,2,4,2
+Lorazepam/ Ativan,lorazepam/ ativan,2,2,2
+Prolixin/ Fluphenazine,prolixin/ fluphenazine,2,3,2
+Propranolol/ Inderal,propranolol/ inderal,2,2,2
+Trazodone/ Desyrel,trazodone/ desyrel,2,2,2
+Wellbutrin/Bupropion,wellbutrin/bupropion,2,2,2
+Benadryl/ Diphenhydramine,benadryl/ diphenhydramine,1,1,0
+Clozapine/ Clozaril,clozapine/ clozaril,1,1,1
+Depakote ER/ Divalproex,depakote er/ divalproex,1,1,1
+Divalproex/ Depakote ER,divalproex/ depakote er,1,1,1
+Doxepin/ Sinequan/ Adapin,doxepin/ sinequan/ adapin,1,1,1
+Fanapt/Iloperidone,fanapt/iloperidone,1,1,1
+Fluoxetine/Prozac,fluoxetine/prozac,1,1,1
+Haloperidol/ Haldol,haloperidol/ haldol,1,1,1
+Hydroxyzine/ Atarax/ Vistaril,hydroxyzine/ atarax/ vistaril,1,1,1
+Lamotrigine/ Lamictal,lamotrigine/ lamictal,1,1,0
+Levothyroxine sodium/ Levotabs/ Levothroid/ etc,levothyroxine sodium/ levotabs/ levothroid/ etc,1,1,1
+Loxitane/ Loxapine,loxitane/ loxapine,1,1,1
+Navane/ Thiothixene,navane/ thiothixene,1,1,1
+Paroxetine/ Paxil,paroxetine/ paxil,1,1,1
+Phentermine Hydrochloride,phentermine hydrochloride,1,1,1
+Remeron/ Mirtazapine,remeron/ mirtazapine,1,2,1
+Restoril/ Temazepam,restoril/ temazepam,1,1,1
+Risperidone/ Risperdal Consta,risperidone/ risperdal consta,1,1,1
+Risperidone/Risperdal,risperidone/risperdal,1,1,1
+Rozerem,rozerem,1,1,1
+Saphris,saphris,1,1,0
+Sleep Eze/ Diphenhydramine,sleep eze/ diphenhydramine,1,1,1
+Synthroid/ Levothyroxine sodium,synthroid/ levothyroxine sodium,1,1,1
+Tegretol/ Carbamazepine,tegretol/ carbamazepine,1,1,1
+Temazepam/ Restoril,temazepam/ restoril,1,1,1
+Topamax/ Topiramate,topamax/ topiramate,1,1,1
+Wellbutrin SR /Bupropion,wellbutrin sr /bupropion,1,1,1

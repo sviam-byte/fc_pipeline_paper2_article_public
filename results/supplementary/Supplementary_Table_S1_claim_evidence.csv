@@ -1,0 +1,11 @@
+﻿claim_id,licensed_claim,evidence,not_licensed
+C01,"Within-cohort AUC is descriptive, not interval-estimated",within summaries; Figure 3,No claim of statistically confirmed 36-cell within panel
+C02,Some directed transfers exceed participant-level permutation null,combined_cell_summary.csv; Figure 4; Table S2,No universal or symmetric transfer claim
+C03,Two Monte-Carlo blocks assess numerical stability,monte_carlo_batch_1.csv; monte_carlo_batch_2.csv,Not independent replication
+C04,Dataset identity is highly predictable within HC and clinical strata,domain_summary.csv; Figure 6,Does not identify a unique technical cause
+C05,Dataset-associated descriptive R2 exceeds diagnosis-associated R2,decomposition_summary.csv; Figure 7,No inferential significance or causal decomposition
+C06,Pooled CV and leave-dataset-out yield different AUC estimates,c06_summary.csv; Figure 5,No causal target-domain-access effect without matched-size control
+C07,No edge-set pair exceeds the conditional set-size baseline after BH/BY,jaccard_summary.csv; Figure 8,Not a procedure-matched reproducibility test
+C08,Motion carries diagnostic information in COBRE/UCLA,motion summaries; Figure 9,Not full motion-controlled transfer and not evaluated for SRPBS
+C09,Metric choice changes UCLA/BASC-12 AUC,metric_sensitivity_summary.csv; Figure 10,No universal ranking of connectivity metrics
+C10,"BASC-12 numeric core and its failed source-label control reproduce","fresh 2026-07-18 full scale-12 rerun; preselected scale-197 spot-check; AUDIT_NOTE_RU.md","No source-label-driven, site-robust, universal biomarker, or full independent replication claim"

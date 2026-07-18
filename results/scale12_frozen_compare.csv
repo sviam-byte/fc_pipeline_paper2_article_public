@@ -1,0 +1,16 @@
+table,status,reference_rows,actual_rows,missing_keys,extra_keys,max_absolute_difference,max_relative_difference,numeric_tolerance_violations,categorical_violations,parquet_status
+transfer_ladder.csv,MATCH,126,126,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+within_ladder.csv,MATCH,63,63,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_ladder_controls.csv,MATCH,126,126,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+portability_summary.csv,MATCH,42,42,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+representation_rank_transfer.csv,MATCH,42,42,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+representation_rank_within.csv,MATCH,21,21,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+compression_baseline_summary.csv,MATCH,6,6,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_decomposition_summary.csv,MATCH,6,6,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_decomposition_control_gated.csv,MATCH,6,6,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_ladder_control_summary.csv,MATCH,42,42,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_ladder_label_permutation_delta.csv,MATCH,42,42,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_auc_subject_bootstrap_ci.csv,MATCH,126,126,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_control_auc_subject_bootstrap_ci.csv,MATCH,126,126,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+transfer_auc_ci_summary.csv,MATCH,42,42,0,0,0.0,0.0,0,0,not_present_csv_authoritative
+control_auc_ci_summary.csv,MATCH,42,42,0,0,0.0,0.0,0,0,not_present_csv_authoritative

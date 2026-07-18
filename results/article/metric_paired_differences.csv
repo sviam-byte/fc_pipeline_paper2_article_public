@@ -1,0 +1,3 @@
+comparison,metric_left,metric_right,delta_auc,ci_low,ci_high,bootstrap_p_two_sided,n_bootstrap,holm_p
+gaussian_te_lag1_minus_pearson,gaussian_te_lag1,pearson,-0.19737704918032795,-0.3122991803278689,-0.0811475409836066,0.0007999800019998,10000,0.0015999600039996
+partial_ledoit_wolf_minus_pearson,partial_ledoit_wolf,pearson,0.08540983606557373,0.002782786885245809,0.16885245901639334,0.044199980001999796,10000,0.044199980001999796

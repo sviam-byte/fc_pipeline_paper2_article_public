@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "checks": {
+    "cohort_total": 606,
+    "healthy_controls_total": 339,
+    "clinical_total": 267,
+    "cohort_group_counts": {
+      "COBRE_0": 74,
+      "COBRE_1": 72,
+      "UCLA_0": 122,
+      "UCLA_1": 50,
+      "SRPBS_0": 143,
+      "SRPBS_1": 145
+    },
+    "age_missing": 0,
+    "sex_missing": 0,
+    "ucla_selected": 172,
+    "ucla_clinical": 50,
+    "ucla_primary_diagnosis_total": 50,
+    "ucla_schizophrenia_dsm_n": 39,
+    "ucla_schizoaffective_dsm_n": 11,
+    "ucla_participants_with_current_named_medication": 46,
+    "ucla_current_named_medication_records": 122,
+    "ucla_unclassified_drug_labels": [],
+    "ect_excluded_from_medication_classes": true,
+    "srpbs_selected": 288,
+    "srpbs_clinical": 145,
+    "srpbs_sites": [
+      "KTT",
+      "KUT",
+      "SWA",
+      "UTO"
+    ],
+    "individual_level_phenotype_copied": false
+  }
+}
